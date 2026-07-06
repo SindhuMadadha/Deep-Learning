@@ -158,3 +158,7 @@ plt.legend()
 plt.show()
 
 OUTPUT  :
+
+<img width="1096" height="765" alt="Image" src="https://github.com/user-attachments/assets/a0fd0ddd-3cd8-4b6a-9369-1348bbdfefcd" />
+
+<img width="1110" height="768" alt="Image" src="https://github.com/user-attachments/assets/03cdbd0e-a820-4941-b53b-28bc765de666" />
